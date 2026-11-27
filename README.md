@@ -83,5 +83,5 @@ Technology professional with a background in Systems Analysis and Development, c
 
 ## 📊 GitHub Stats
 
-![Thiago's GitHub stats](https://github-readme-stats.vercel.app/api?username=ThiagoVilar&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ThiagoVilar&layout=compact&theme=dark&hide_border=true)
+![Thiago's GitHub stats](https://github-readme-stats.vercel.app/api?username=ThiagoVilar&show_icons=true&theme=dark&hide_border=true&v=2)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ThiagoVilar&layout=compact&theme=dark&hide_border=true&v=2)
